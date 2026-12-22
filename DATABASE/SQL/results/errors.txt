@@ -1,0 +1,71 @@
+К01. PK города
+ERROR:  duplicate key value violates unique constraint "pk_city"
+DETAIL:  Key ("id_города")=(1) already exists.
+
+К02. FK фотографии
+ERROR:  insert or update on table "photo" violates foreign key constraint "fk_photo_ad"
+DETAIL:  Key (объявление)=(99999) is not present in table "listing".
+
+К03. Email · Б5
+ERROR:  duplicate key value violates unique constraint "uq_email"
+DETAIL:  Key (email)=(u1@example.org) already exists.
+
+К04. Телефон
+ERROR:  duplicate key value violates unique constraint "uq_phone"
+DETAIL:  Key ("телефон")=(+70000000001) already exists.
+
+К05. Категория
+ERROR:  duplicate key value violates unique constraint "uq_category"
+DETAIL:  Key ("название")=(Дом) already exists.
+
+К06. Адрес фото
+ERROR:  duplicate key value violates unique constraint "uq_photo_url"
+DETAIL:  Key ("url_файла")=(https://example.org/img/1/1.jpg) already exists.
+
+К07. Повтор жалобы
+ERROR:  duplicate key value violates unique constraint "uq_report"
+DETAIL:  Key ("отправитель", "объявление")=(6, 10) already exists.
+
+К08. Статус профиля
+ERROR:  new row for relation "app_user" violates check constraint "ck_user_status"
+DETAIL:  Failing row contains (4, Павел, u4@example.org, demo_hash_4, +70000000004, гость, 2026-09-09).
+
+К09. Цена · Б3
+ERROR:  new row for relation "listing" violates check constraint "ck_price"
+DETAIL:  Failing row contains (2, Смартфон 64 ГБ, Новый аккумулятор, -1.00, на модерации, null, 2, 6, 1).
+
+К10. Статус лота
+ERROR:  new row for relation "listing" violates check constraint "ck_listing_status"
+DETAIL:  Failing row contains (9, Стул офисный, Регулируется высота, 2700.00, продано, null, 8, 8, 1).
+
+К11. Дата публикации
+ERROR:  new row for relation "listing" violates check constraint "ck_pub_date"
+DETAIL:  Failing row contains (9, Стул офисный, Регулируется высота, 2700.00, активно, null, 8, 8, 1).
+
+К12. Оценка · Б4
+ERROR:  new row for relation "review" violates check constraint "ck_grade"
+DETAIL:  Failing row contains (1, Телефон как в описании, 6, 4, 1, 1, 2026-12-22).
+
+К13. Самоотзыв · Б2
+ERROR:  new row for relation "review" violates check constraint "ck_not_self"
+DETAIL:  Failing row contains (1, Телефон как в описании, 5, 1, 1, 1, 2026-12-22).
+
+К14. Статус жалобы
+ERROR:  new row for relation "complaint" violates check constraint "ck_case_status"
+DETAIL:  Failing row contains (1, Нет зарядки, проверка, 6, 10).
+
+К15. Обязательное имя
+ERROR:  null value in column "имя" of relation "app_user" violates not-null constraint
+DETAIL:  Failing row contains (1, null, u1@example.org, demo_hash_1, +70000000001, активен, 2026-09-12).
+
+К16. Публикация · Б1
+ERROR:  Сначала отправьте объявление на модерацию
+CONTEXT:  PL/pgSQL function check_listing() line 7 at RAISE
+
+К17. Фото № 11 · Б7
+ERROR:  К объявлению уже прикреплено 10 фотографий
+CONTEXT:  PL/pgSQL function check_photos() line 10 at RAISE
+
+К18. Чат · Б8
+ERROR:  Нельзя писать заблокированному пользователю
+CONTEXT:  PL/pgSQL function check_recipient() line 6 at RAISE

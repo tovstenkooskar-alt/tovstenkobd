@@ -1,0 +1,23 @@
+      результат
+----------------------
+ Пройдено 18 проверок
+(1 row)
+
+NOTICE:  К01 OK [23505] duplicate key value violates unique constraint "pk_city"
+NOTICE:  К02 OK [23503] insert or update on table "photo" violates foreign key constraint "fk_photo_ad"
+NOTICE:  К03 OK [23505] duplicate key value violates unique constraint "uq_email"
+NOTICE:  К04 OK [23505] duplicate key value violates unique constraint "uq_phone"
+NOTICE:  К05 OK [23505] duplicate key value violates unique constraint "uq_category"
+NOTICE:  К06 OK [23505] duplicate key value violates unique constraint "uq_photo_url"
+NOTICE:  К07 OK [23505] duplicate key value violates unique constraint "uq_report"
+NOTICE:  К08 OK [23514] new row for relation "app_user" violates check constraint "ck_user_status"
+NOTICE:  К09 OK [23514] new row for relation "listing" violates check constraint "ck_price"
+NOTICE:  К10 OK [23514] new row for relation "listing" violates check constraint "ck_listing_status"
+NOTICE:  К11 OK [23514] new row for relation "listing" violates check constraint "ck_pub_date"
+NOTICE:  К12 OK [23514] new row for relation "review" violates check constraint "ck_grade"
+NOTICE:  К13 OK [23514] new row for relation "review" violates check constraint "ck_not_self"
+NOTICE:  К14 OK [23514] new row for relation "complaint" violates check constraint "ck_case_status"
+NOTICE:  К15 OK [23502] null value in column "имя" of relation "app_user" violates not-null constraint
+NOTICE:  К16 OK [P0001] Сначала отправьте объявление на модерацию
+NOTICE:  К17 OK [P0001] К объявлению уже прикреплено 10 фотографий
+NOTICE:  К18 OK [P0001] Нельзя писать заблокированному пользователю

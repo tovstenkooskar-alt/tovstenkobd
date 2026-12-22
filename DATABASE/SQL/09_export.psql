@@ -1,0 +1,2 @@
+\encoding UTF8
+\copy (SELECT id_объявления, заголовок, город, категория, цена, продавец FROM ads.v_catalog ORDER BY id_объявления) TO 'catalog.csv' WITH (FORMAT CSV, HEADER true, DELIMITER ';', ENCODING 'UTF8')
