@@ -30,3 +30,4 @@
 2. [Основы баз данных](HOMEWORK/homework_02.md)
 3. [Изменение записи по первичному ключу](HOMEWORK/homework_03.md)
 4. [СУБД и связи между таблицами](HOMEWORK/homework_04.md)
+5. [База данных библиотеки](HOMEWORK/homework_05.md)
